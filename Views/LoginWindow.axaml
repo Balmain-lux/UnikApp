@@ -1,0 +1,76 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d"
+        x:Class="UnikApp.LoginWindow"
+       Title="Вход в систему"
+        Width="400"
+        Height="500"
+        CanResize="False"
+        WindowStartupLocation="CenterScreen">
+
+	<Design.DataContext>
+		<Object></Object>
+	</Design.DataContext>
+
+	<Grid RowDefinitions="Auto,Auto,Auto,Auto,Auto,Auto"
+          ColumnDefinitions="*"
+          Margin="30">
+
+		
+		<Border Grid.Row="0"
+                Width="120"
+                Height="120"
+                CornerRadius="10"
+                Background="#2C3E50"
+                Margin="0,20,0,20"
+                HorizontalAlignment="Center">
+			<TextBlock Text="QR-Code"
+                       Foreground="White"
+                       FontSize="16"
+                       FontWeight="Bold"
+                       VerticalAlignment="Center"
+                       HorizontalAlignment="Center"/>
+		</Border>
+
+		<TextBlock Grid.Row="1"
+                   Text="Здравствуй студент"
+                   FontSize="24"
+                   FontWeight="Bold"
+                   Foreground="#2C3E50"
+                   HorizontalAlignment="Center"
+                   Margin="0,0,0,20"/>
+
+		<TextBlock Grid.Row="2"
+                   Text="Необходимо ввести пароль"
+                   FontSize="14"
+                   Foreground="#7F8C8D"
+                   HorizontalAlignment="Center"
+                   Margin="0,0,0,10"/>
+
+		<TextBox Grid.Row="3"
+                 x:Name="PasswordBox"
+                 PasswordChar="●"
+                 Width="250"
+                 HorizontalAlignment="Center"
+                 Margin="0,0,0,20"
+                 FontSize="14"/>
+
+		<Button Grid.Row="4"
+                x:Name="LoginButton"
+                Content="Войти"
+                Width="200"
+                HorizontalAlignment="Center"
+                Margin="0,0,0,10"/>
+
+		<TextBlock Grid.Row="5"
+                   x:Name="ErrorMessage"
+                   Text=""
+                   Foreground="#E74C3C"
+                   FontSize="12"
+                   HorizontalAlignment="Center"
+                   IsVisible="False"/>
+	</Grid>
+  
+</Window>

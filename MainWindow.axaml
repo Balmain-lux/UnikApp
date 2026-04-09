@@ -1,0 +1,63 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" 
+        x:Class="UnikApp.MainWindow"
+        Title="Университетская информационная система"
+        Width="1100"
+        Height="700"
+        WindowStartupLocation="CenterScreen">
+
+	<Grid RowDefinitions="Auto,*">
+
+		<!-- Верхняя панель навигации -->
+		<Border Grid.Row="0"
+                Background="#2C3E50"
+                Padding="15,10">
+			<StackPanel Orientation="Horizontal" Spacing="10">
+				<Button x:Name="BtnFaculties"
+                        Content="Факультеты"
+                        Width="120"
+                        Background="#34495E"/>
+				<Button x:Name="BtnDepartments"
+                        Content="Кафедры"
+                        Width="120"
+                        Background="#34495E"/>
+				<Button x:Name="BtnDisciplines"
+                        Content="Дисциплины"
+                        Width="120"
+                        Background="#34495E"/>
+				<Button x:Name="BtnEmployees"
+                        Content="Сотрудники"
+                        Width="120"
+                        Background="#34495E"/>
+				<Button x:Name="BtnSpecialties"
+                        Content="Специальности"
+                        Width="120"
+                        Background="#34495E"/>
+				<Button x:Name="BtnStudents"
+                        Content="Студенты"
+                        Width="120"
+                        Background="#34495E"/>
+				<Button x:Name="BtnExams"
+                        Content="Экзамены"
+                        Width="120"
+                        Background="#34495E"/>
+
+				<Rectangle Width="1" Fill="#7F8C8D" Margin="10,0"/>
+
+				<Button x:Name="BtnLogout"
+                        Content="Выйти"
+                        Width="100"
+                        Background="#E74C3C"/>
+			</StackPanel>
+		</Border>
+
+		<!-- Основной контент -->
+		<ScrollViewer Grid.Row="1" HorizontalScrollBarVisibility="Auto">
+			<ContentControl x:Name="MainContent" Margin="20"/>
+		</ScrollViewer>
+	</Grid>
+	
+</Window>
